@@ -4,8 +4,7 @@
     "dependencies": {
         "core": "*",
         "radio": "*",
-        "microphone": "*",
-        "Adsız": "github:10-biter/adsz#master"
+        "microphone": "*"
     },
     "files": [
         "main.ts",
